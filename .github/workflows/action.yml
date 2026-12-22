@@ -1,0 +1,6 @@
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps: [{uses: rehanshaikh1207/rename-test-ci@v1}]

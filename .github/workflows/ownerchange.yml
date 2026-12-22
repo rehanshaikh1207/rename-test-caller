@@ -1,0 +1,6 @@
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps: [{uses: nick-invision/retry@v3, with: {timeout_minutes: 1, max_attempts: 1, command: echo OWNER_OK}}]

@@ -1,0 +1,6 @@
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps: [{uses: actions/checkout@v4, with: {repository: rehanshaikh1207/rename-test-ci, ref: v1}}, {run: test -f action.yml}]

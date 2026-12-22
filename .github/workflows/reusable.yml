@@ -1,0 +1,5 @@
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  t:
+    uses: rehanshaikh1207/rename-test-ci/.github/workflows/shared.yml@v1
