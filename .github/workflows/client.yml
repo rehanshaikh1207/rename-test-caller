@@ -1,0 +1,5 @@
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  t:
+    uses: btr-rename-test/shared-ci/.github/workflows/shared.yml@v1
